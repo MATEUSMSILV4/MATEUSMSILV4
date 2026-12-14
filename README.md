@@ -1,77 +1,99 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+  <h1>Olá, eu sou o Mateus Marcolino 👋</h1>
+  <h3>Desenvolvedor Back-end Java | Spring Boot | APIs RESTful</h3>
 
-###
-
-<div align="center">
-  <a href="linkedin.com/in/mateus-marcolino-da-silva-0a4636221" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  <a href="https://www.linkedin.com/in/mateus-marcolino-da-silva-0a4636221" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="marcolinosbs7@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+  <a href="mailto:marcolinosbs7@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>
 
-###
+---
 
-<h1 align="center">Olá! 👋 Seja bem-vindo ao meu perfil!</h1>
+## 👨‍💻 Sobre mim
 
-###
+Sou desenvolvedor Java com foco em back-end, apaixonado por construir **APIs RESTful escaláveis, seguras e bem testadas** com o ecossistema Spring.
 
-<h3 align="left">👩‍💻 Eu sou Mateus Marcolino, um entusiasta da tecnologia apaixonado por desenvolvimento de software. 🚀</h3>
+- 🔭 Atualmente trabalho com **Java + Spring Boot** no desenvolvimento de APIs
+- 🗄️ Experiência com bancos relacionais (**PostgreSQL** e **MySQL**), modelagem de dados e otimização de queries
+- 🧱 Busco aplicar boas práticas: **Clean Code, SOLID, arquitetura em camadas e REST**
+- 🌱 Estudando: **Docker, Spring Security (JWT), testes automatizados e CI/CD**
+- ⚡ No tempo livre, exploro novas tecnologias e automatizo tarefas
+- 📫 Vamos nos conectar!
 
-###
+---
 
-<p align="left">Olá! 👋 Eu sou Mateus Marcolino<br>🔭 Atualmente, trabalho como Desenvolvedor Java, criando APIs RESTful escaláveis com Spring.<br><br>📚 Tenho experiência em bancos de dados relacionais (MySQL, PostgreSQL), aplicando boas práticas de modelagem e otimização.<br><br>⚡ No meu tempo livre, gosto de explorar novas tecnologias, automatizar tarefas.<br><br>📫 Vamos nos conectar!</p>
+## 🛠️ Tech Stack
 
-###
+### Back-end
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
 
-<h3 align="left">🛠Linguagens de Programação</h3>
+### Banco de dados
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 
-###
+### Ferramentas e DevOps
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="apache logo"  />
-</div>
+### Testes
+<img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
+<img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" />
 
-###
+### Outras tecnologias
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 
-<h3 align="left">🔥   My Stats :</h3>
+---
 
-###
+## 🚀 O que sei fazer
+
+- Criar APIs RESTful com Spring Boot (controllers, services, repositories e DTOs)
+- Persistência com Spring Data JPA / Hibernate
+- Tratamento global de exceções e validações com Bean Validation
+- Autenticação e autorização com Spring Security e JWT
+- Documentação de APIs com Swagger/OpenAPI
+- Versionamento de banco com Flyway/Liquibase
+- Containerização com Docker
+
+> Ajuste esta lista para refletir só o que você realmente domina hoje.
+
+---
+
+## 📌 Projetos em destaque
+
+| Projeto | Descrição | Tecnologias |
+|---------|-----------|-------------|
+| [Nome do projeto 1](https://github.com/MATEUSMSILV4/nome-do-repo) | API REST de ... com autenticação JWT | Java, Spring Boot, PostgreSQL |
+| [Nome do projeto 2](https://github.com/MATEUSMSILV4/nome-do-repo) | Sistema de ... com CRUD completo | Java, Spring Data JPA, MySQL |
+| [Nome do projeto 3](https://github.com/MATEUSMSILV4/nome-do-repo) | Descrição curta | Java, Docker |
+
+---
+
+## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MATEUSMSILV4&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="250" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=MATEUSMSILV4&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MATEUSMSILV4&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MATEUSMSILV4&layout=compact&langs_count=6&theme=dracula&hide_border=true" alt="Top languages" />
 </div>
-
-###
-
-<img src="https://raw.githubusercontent.com/MATEUSMSILV4/MATEUSMSILV4/output/snake.svg" alt="Snake animation" />
-
-###
 
 <div align="center">
-  <img src="https://profile-counter.glitch.me/MATEUSMSILV4/count.svg?"  />
+  <img src="https://raw.githubusercontent.com/MATEUSMSILV4/MATEUSMSILV4/output/snake.svg" alt="Snake animation" />
 </div>
 
-###
+---
+
+<div align="center">
+  <p>💬 Aberto a oportunidades e networking. Vamos conversar!</p>
+</div>
